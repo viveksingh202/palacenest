@@ -1,0 +1,112 @@
+#Listing{
+    width: 100%;
+    min-height: 100vh;   /* 🔥 height nahi, min-height */
+    display: flex;
+    justify-content: center;        
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+
+    padding: 180px 20px 40px;   /* 🔥 navbar ke liye space */
+    box-sizing: border-box;
+}
+
+/* FORM */
+#Listing form{
+    width: 70%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* TITLE */
+#listingtitle{
+    font-size: 40px;
+    font-weight: 300;
+    color: black;
+    margin-bottom: 20px;
+}
+
+/* FIELD WRAPPER */
+#Listing .list{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* LABEL */
+#Listing .list label{
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+}
+
+/* INPUT + TEXTAREA */
+#Listing .list input,
+#Listing .list textarea{
+    width: 90%;
+    padding: 6px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 14px;
+    color: black;
+    border: 1px solid rgb(16, 15, 15);
+}
+
+/* TEXTAREA */
+#Listing textarea{
+    height: 80px;
+    resize: none;
+}
+
+/* BUTTON */
+#listingbtn{
+    padding: 10px 40px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgb(245, 14, 14);
+    color: white;
+    font-size: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    margin-top: 40px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* BUTTON HOVER */
+#listingbtn:hover{
+    background-color: white;
+    color: red;
+    border: 2px solid red;
+}
+
+/* ICON */
+#listingbtn svg{
+    width: 20px;
+    height: 20px;
+    color: white;
+}
+
+/* 🔥 RESPONSIVE */
+@media (max-width: 768px){
+    #Listing{
+        padding: 120px 15px 20px;
+    }
+
+    #Listing form{
+        width: 100%;
+    }
+
+    #Listing .list input,
+    #Listing .list textarea{
+        width: 100%;
+    }
+}

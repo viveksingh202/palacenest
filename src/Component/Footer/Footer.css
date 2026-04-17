@@ -1,0 +1,90 @@
+#footer{
+    width: 100%;
+    background-color: #111;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 🔝 Top Section */
+.footerstop{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 40px 60px;
+    gap: 30px;
+}
+
+/* 📦 Boxes */
+.footerstop div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 200px;
+}
+
+/* 🔤 Headings */
+#contact1,
+#services,
+#Quick,
+#logo{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+/* ✨ Text */
+.footerstop span{
+    font-size: 14px;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.footerstop span:hover{
+    color: white;
+}
+
+/* 🔘 Button */
+.box4 button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.box4 button:hover{
+    background-color: transparent;
+    border: 1px solid red;
+}
+
+/* 🔽 Bottom Section */
+.footerbottom{
+    width: 100%;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 60px;
+    font-size: 13px;
+    color: #aaa;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* 📱 Responsive */
+@media(max-width: 768px){
+    .footerstop{
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .footerbottom{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
