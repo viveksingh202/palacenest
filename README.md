@@ -16,8 +16,37 @@ A premium property rental web application built using React that allows users to
 ## 🌐 Live Demo
 (https://palacenest.netlify.app)
 
-## 📸 Screenshots
-(Add images here if needed)
+---
+
+## 📸 Application Screenshots
+
+### 1. Website Interface
+
+![PalaceNest Interface](Screenshot%202026-12-17%20102219.png)
+
+### 2. Property Rental Interface
+
+![Property Rental](Screenshot%202026-12-17%20102338.png)
+
+### 3. Application Preview
+
+![Application Preview](Screenshot%202026-12-17%20102407.png)
+
+---
+
+## 🚀 Live Demo
+
+Experience PalaceNest directly through the live website.
+
+[![Visit Live Website](https://img.shields.io/badge/Live%20Demo-PalaceNest-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://palacenest.netlify.app/)
+
+**Live Website:** https://palacenest.netlify.app/
+
+**Deployment Platform:** Netlify
+
+---
+
+🏡 PalaceNest — Discover Your Perfect Place to Stay.
 
 ## 📌 Author
 **Vivek Singh**
