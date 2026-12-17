@@ -48,5 +48,4 @@ Experience PalaceNest directly through the live website.
 
 🏡 PalaceNest — Discover Your Perfect Place to Stay.
 
-## 📌 Author
-**Vivek Singh**
+
